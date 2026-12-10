@@ -3,6 +3,8 @@
 [HUSKYLENS 2 is an easy-to-play AI vision sensor that provides a variety of AI vision functions, such as object detection, pose recognition, and instance segmentation.](https://www.dfrobot.com/product-2995.html)
 ## Basic usage
 
+Firmware **v1.4.2+** is required. This extension uses the 14-byte protocol data header; older firmware will not switch algorithms from micro:bit.
+
 ## Example
 HuskyLens 2 offers a very detailed tutorial on using MakeCode.(https://wiki.dfrobot.com/Tutorial%20for%20HUSKYLENS%202%20and%20micro:bit%20Graphical%20Programming(MakeCode))
 
